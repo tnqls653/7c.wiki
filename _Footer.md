@@ -54,3 +54,37 @@ int main()
 }
 -김세아-
 
+#include <stdio.h>
+
+void hello() {
+    printf("Hello, world!\n");
+}
+
+int main() {
+    // 함수 포인터 선언
+    void (*func_ptr)() = hello;
+
+    // 함수 포인터를 통해 함수 호출
+    func_ptr();
+
+    return 0;
+}
+
+#include <stdio.h>
+
+void greet() {
+    printf("Greetings!\n");
+}
+
+// 함수를 반환하는 함수
+void (*get_function())() {
+    return greet;
+}
+
+int main() {
+    void (*func_ptr)() = get_function();
+    func_ptr();  // greet() 호출됨
+    return 0;
+}
+-단비-
+
