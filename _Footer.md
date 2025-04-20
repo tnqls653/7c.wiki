@@ -54,6 +54,7 @@ int main()
 }
 -김세아-
 
+//사용자 정의 함수 3
 #include <stdio.h>
 
 void hello() {
@@ -70,6 +71,7 @@ int main() {
     return 0;
 }
 
+//사용자 정의 함수 4
 #include <stdio.h>
 
 void greet() {
