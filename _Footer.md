@@ -90,3 +90,48 @@ int main() {
 }
 -단비-
 
+//사용자 정의 함수 5
+#include <stdio.h>
+
+void calculate_sum_diff(int num1, int num2, int* sum_result, int* diff_result)
+{
+    *sum_result = num1 + num2;
+    *diff_result = num1 - num2;
+    printf("합 = %d, 차 = %d\n", *sum_result, *diff_result);
+}
+
+int main()
+{
+    int a = 15;
+    int b = 7;
+    int sum;
+    int diff;
+
+    calculate_sum_diff(a, b, &sum, &diff);
+
+    printf("결과: 합 = %d, 차 = %d\n", sum, diff);
+
+    return 0;
+}
+
+//사용자 정의 함수 6
+#include <stdio.h>
+
+void increment(int* num)
+{
+    (*num)++;
+}
+
+int main()
+{
+    int count = 5;
+
+    printf("증가 전: count = %d\n", count);
+
+    increment(&count);
+
+    printf("증가 후: count = %d\n", count);
+
+    return 0;
+}
+-박선호-
