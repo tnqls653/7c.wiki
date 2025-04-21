@@ -135,3 +135,51 @@ int main()
     return 0;
 }
 -박선호-
+
+//사용자 정의 함수 7
+#include <stdio.h>
+
+void checkPointer(int* a)  
+{
+    if (a == NULL)  
+    {
+        printf("Hello.\n"); 
+    } 
+    else  
+    {
+        printf("%d\n", *a); 
+    }
+}
+
+int main() 
+{
+    int* b = NULL; 
+    int c = 20; 
+
+    checkPointer(b);  
+    checkPointer(&c); 
+
+    return 0;
+}
+
+//사용자 정의 함수 8
+#include <stdio.h>
+
+void doubleNumber(int* num) 
+{
+    *num = *num * 2;  
+}
+
+int main() 
+{
+    int a = 3;
+     
+    printf("%d\n", a);
+  
+    doubleNumber(&a);
+  
+    printf("%d\n", a);
+ 
+    return 0;
+}
+-이수빈-
