@@ -182,3 +182,41 @@ int main()
     return 0;
 }
 -이수빈-
+
+//사용자 정의함수9
+#include <stdio.h>
+int add(int a, int b)
+{
+    return a + b;
+}
+
+int main()
+{
+    int x, y;
+    printf("두 정수를 입력하세요: ");
+    scanf("%d %d", &x, &y);
+
+    int sum = add(x, y);
+    printf("두 수의 합: %d\n", sum);
+
+    return 0;
+}
+//사용자 정의함수10
+#include <stdio.h>
+bool isEven(int num) {
+    return num % 2 == 0;
+}
+
+int main() {
+    int number;
+    printf("정수를 입력하세요: ");
+    scanf("%d", &number);
+
+    if (isEven(number)) {
+        printf("%d는 짝수입니다.\n", number);
+    } else {
+        printf("%d는 홀수입니다.\n", number);
+    }
+
+    return 0;
+}
